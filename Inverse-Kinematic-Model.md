@@ -47,9 +47,19 @@ v<sub>0</sub> = v<sub>1</sub> * cos(γ<sub>1</sub>) + L<sub>1f</sub> * (θ(dot)<
 
 Tractor yaw rate:
 
+θ(dot)<sub>0</sub>= sign(v<sub>1</sub>) * sign(L<sub>0b</sub>) * (-(v<sub>1</sub>/L<sub>0b</sub>) * sin(γ<sub>1</sub>)+(L<sub>1f</sub> /<sub>L0b</sub>) * (θ(dot)<sub>1</sub>) * cos(γ<sub>1</sub>))  
 
 ![image](https://github.com/ErikasBed/DS_MinorProject/assets/127884421/7df080e4-ffda-433b-8fdd-909e6e369451)
 
 
 Steer angle at steer axle:
 
+δ<sub>I2K</sub> = tan-(L<sub>0f</sub> * θ(dot)<sub>0</sub>/v<sub>0</sub>) 
+
+![image](https://github.com/ErikasBed/DS_MinorProject/assets/127884421/5252d5b3-3fba-45ee-ba04-77abc781986a)
+
+
+In overall, the inverse kinematic model in the Simulink environment looks like this:
+
+
+![image](https://github.com/ErikasBed/DS_MinorProject/assets/127884421/62919c98-b8c6-44e2-98d0-87aeaad6e8c0)

@@ -1,3 +1,12 @@
+The goal of the test plan is to verify that the developed system is performing as expected, including reading the sensor data, computing it accordingly to the inverse kinematic model and successfully controlling the motor. Besides the intended operation, system should have a certain level of fault tolerance, which is achieved by applying hardware and software redundancy strategies. In addition, system should provide a membership service to easily adapt data transfer and integrity between different nodes of the system, allowing to add or remove trailers without need to change the algorithm by the user.
+The test plan will be executed following the previously estimated FMEA results, however, due to time constraints and the opportunity to fix certain types of faults by simply implementing more hardware redundancy, which can be achieved relatively easily, but brings a little necessity to perform it, the issues aimed to be fixed were narrowed down to 3 groups:
+1.	Loss of a Truck. Failures associated with a loss of the truck are noted as #1, #7 and #12 in the table X.
+2.	Loss of a Trailer. Failures #2, #5, #8 and #12 represent the loss of the Trailer.
+3.	Uncertainty of the signals. Faults related to signals being tampered with are mentioned in faults #6 and #13.
+The scope of the testing will be limited to the control algorithm of the system, fault tolerance of previously mentioned 3 groups of faults, as well as basic membership service. Table below represents the steps that has to be checked to either pass or fail functionality of the system. The test happens mostly by verifying if architecture works as intended, as well as disconnecting/connecting power, CAN communication and sensor wires to verify that applied fault tolerance measures are working. Test will be performed without changing the algorithm, but using HANTune and *Software for CAN readings in RT*.
+Table (*): Test plan execution. 
+
+
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"

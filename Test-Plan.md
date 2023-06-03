@@ -31,8 +31,8 @@ href="file:///C:/Users/37060/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
   <w:IgnoreMixedContent>false</w:IgnoreMixedContent>
   <w:AlwaysShowPlaceholderText>false</w:AlwaysShowPlaceholderText>
   <w:DoNotPromoteQF/>
-  <w:LidThemeOther>NL</w:LidThemeOther>
-  <w:LidThemeAsian>JA</w:LidThemeAsian>
+  <w:LidThemeOther>EN-US</w:LidThemeOther>
+  <w:LidThemeAsian>X-NONE</w:LidThemeAsian>
   <w:LidThemeComplexScript>AR-SA</w:LidThemeComplexScript>
   <w:Compatibility>
    <w:BreakWrappedTables/>
@@ -642,13 +642,6 @@ href="file:///C:/Users/37060/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 <!--
  /* Font Definitions */
  @font-face
-	{font-family:Wingdings;
-	panose-1:5 0 0 0 0 0 0 0 0 0;
-	mso-font-charset:2;
-	mso-generic-font-family:auto;
-	mso-font-pitch:variable;
-	mso-font-signature:0 268435456 0 0 -2147483648 0;}
-@font-face
 	{font-family:"Cambria Math";
 	panose-1:2 4 5 3 5 4 6 3 2 4;
 	mso-font-charset:0;
@@ -656,144 +649,37 @@ href="file:///C:/Users/37060/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 	mso-font-pitch:variable;
 	mso-font-signature:-536869121 1107305727 33554432 0 415 0;}
 @font-face
-	{font-family:Calibri;
-	panose-1:2 15 5 2 2 2 4 3 2 4;
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;
 	mso-font-charset:0;
 	mso-generic-font-family:swiss;
 	mso-font-pitch:variable;
-	mso-font-signature:-469750017 -1040178053 9 0 511 0;}
+	mso-font-signature:-520081665 -1073717157 41 0 66047 0;}
  /* Style Definitions */
  p.MsoNormal, li.MsoNormal, div.MsoNormal
 	{mso-style-unhide:no;
 	mso-style-qformat:yes;
 	mso-style-parent:"";
-	margin-top:0cm;
-	margin-right:0cm;
-	margin-bottom:8.0pt;
-	margin-left:0cm;
-	line-height:107%;
+	margin:0cm;
+	line-height:120%;
 	mso-pagination:widow-orphan;
-	font-size:11.0pt;
-	font-family:"Calibri",sans-serif;
-	mso-ascii-font-family:Calibri;
-	mso-ascii-theme-font:minor-latin;
-	mso-fareast-font-family:Calibri;
-	mso-fareast-theme-font:minor-latin;
-	mso-hansi-font-family:Calibri;
-	mso-hansi-theme-font:minor-latin;
-	mso-bidi-font-family:Arial;
-	mso-bidi-theme-font:minor-bidi;
-	mso-ansi-language:NL;}
-p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph
-	{mso-style-priority:34;
-	mso-style-unhide:no;
-	mso-style-qformat:yes;
-	margin-top:0cm;
-	margin-right:0cm;
-	margin-bottom:8.0pt;
-	margin-left:36.0pt;
-	mso-add-space:auto;
-	line-height:107%;
-	mso-pagination:widow-orphan;
-	font-size:11.0pt;
-	font-family:"Calibri",sans-serif;
-	mso-ascii-font-family:Calibri;
-	mso-ascii-theme-font:minor-latin;
-	mso-fareast-font-family:Calibri;
-	mso-fareast-theme-font:minor-latin;
-	mso-hansi-font-family:Calibri;
-	mso-hansi-theme-font:minor-latin;
-	mso-bidi-font-family:Arial;
-	mso-bidi-theme-font:minor-bidi;
-	mso-ansi-language:NL;}
-p.MsoListParagraphCxSpFirst, li.MsoListParagraphCxSpFirst, div.MsoListParagraphCxSpFirst
-	{mso-style-priority:34;
-	mso-style-unhide:no;
-	mso-style-qformat:yes;
-	mso-style-type:export-only;
-	margin-top:0cm;
-	margin-right:0cm;
-	margin-bottom:0cm;
-	margin-left:36.0pt;
-	mso-add-space:auto;
-	line-height:107%;
-	mso-pagination:widow-orphan;
-	font-size:11.0pt;
-	font-family:"Calibri",sans-serif;
-	mso-ascii-font-family:Calibri;
-	mso-ascii-theme-font:minor-latin;
-	mso-fareast-font-family:Calibri;
-	mso-fareast-theme-font:minor-latin;
-	mso-hansi-font-family:Calibri;
-	mso-hansi-theme-font:minor-latin;
-	mso-bidi-font-family:Arial;
-	mso-bidi-theme-font:minor-bidi;
-	mso-ansi-language:NL;}
-p.MsoListParagraphCxSpMiddle, li.MsoListParagraphCxSpMiddle, div.MsoListParagraphCxSpMiddle
-	{mso-style-priority:34;
-	mso-style-unhide:no;
-	mso-style-qformat:yes;
-	mso-style-type:export-only;
-	margin-top:0cm;
-	margin-right:0cm;
-	margin-bottom:0cm;
-	margin-left:36.0pt;
-	mso-add-space:auto;
-	line-height:107%;
-	mso-pagination:widow-orphan;
-	font-size:11.0pt;
-	font-family:"Calibri",sans-serif;
-	mso-ascii-font-family:Calibri;
-	mso-ascii-theme-font:minor-latin;
-	mso-fareast-font-family:Calibri;
-	mso-fareast-theme-font:minor-latin;
-	mso-hansi-font-family:Calibri;
-	mso-hansi-theme-font:minor-latin;
-	mso-bidi-font-family:Arial;
-	mso-bidi-theme-font:minor-bidi;
-	mso-ansi-language:NL;}
-p.MsoListParagraphCxSpLast, li.MsoListParagraphCxSpLast, div.MsoListParagraphCxSpLast
-	{mso-style-priority:34;
-	mso-style-unhide:no;
-	mso-style-qformat:yes;
-	mso-style-type:export-only;
-	margin-top:0cm;
-	margin-right:0cm;
-	margin-bottom:8.0pt;
-	margin-left:36.0pt;
-	mso-add-space:auto;
-	line-height:107%;
-	mso-pagination:widow-orphan;
-	font-size:11.0pt;
-	font-family:"Calibri",sans-serif;
-	mso-ascii-font-family:Calibri;
-	mso-ascii-theme-font:minor-latin;
-	mso-fareast-font-family:Calibri;
-	mso-fareast-theme-font:minor-latin;
-	mso-hansi-font-family:Calibri;
-	mso-hansi-theme-font:minor-latin;
-	mso-bidi-font-family:Arial;
-	mso-bidi-theme-font:minor-bidi;
-	mso-ansi-language:NL;}
+	font-size:10.0pt;
+	mso-bidi-font-size:12.0pt;
+	font-family:"Tahoma",sans-serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-bidi-font-family:"Times New Roman";
+	mso-ansi-language:NL;
+	mso-fareast-language:NL;}
 .MsoChpDefault
 	{mso-style-type:export-only;
 	mso-default-props:yes;
-	font-family:"Calibri",sans-serif;
-	mso-ascii-font-family:Calibri;
-	mso-ascii-theme-font:minor-latin;
-	mso-fareast-font-family:Calibri;
-	mso-fareast-theme-font:minor-latin;
-	mso-hansi-font-family:Calibri;
-	mso-hansi-theme-font:minor-latin;
-	mso-bidi-font-family:Arial;
-	mso-bidi-theme-font:minor-bidi;
+	font-size:10.0pt;
+	mso-ansi-font-size:10.0pt;
+	mso-bidi-font-size:10.0pt;
 	mso-font-kerning:0pt;
 	mso-ligatures:none;
-	mso-ansi-language:NL;}
-.MsoPapDefault
-	{mso-style-type:export-only;
-	margin-bottom:8.0pt;
-	line-height:107%;}
+	mso-ansi-language:NL;
+	mso-fareast-language:NL;}
 @page WordSection1
 	{size:612.0pt 792.0pt;
 	margin:72.0pt 72.0pt 72.0pt 72.0pt;
@@ -802,75 +688,6 @@ p.MsoListParagraphCxSpLast, li.MsoListParagraphCxSpLast, div.MsoListParagraphCxS
 	mso-paper-source:0;}
 div.WordSection1
 	{page:WordSection1;}
- /* List Definitions */
- @list l0
-	{mso-list-id:214898984;
-	mso-list-type:hybrid;
-	mso-list-template-ids:-181502648 67698703 -1 -1 -1 -1 -1 -1 -1 -1;}
-@list l0:level1
-	{mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;}
-@list l0:level2
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:"Courier New";}
-@list l0:level3
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Wingdings;}
-@list l0:level4
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Symbol;}
-@list l0:level5
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:"Courier New";}
-@list l0:level6
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Wingdings;}
-@list l0:level7
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Symbol;}
-@list l0:level8
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:"Courier New";}
-@list l0:level9
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Wingdings;}
-ol
-	{margin-bottom:0cm;}
-ul
-	{margin-bottom:0cm;}
 -->
 </style>
 <!--[if gte mso 10]>
@@ -884,47 +701,30 @@ ul
 	mso-style-priority:99;
 	mso-style-parent:"";
 	mso-padding-alt:0cm 5.4pt 0cm 5.4pt;
-	mso-para-margin-top:0cm;
-	mso-para-margin-right:0cm;
-	mso-para-margin-bottom:8.0pt;
-	mso-para-margin-left:0cm;
-	line-height:107%;
+	mso-para-margin:0cm;
 	mso-pagination:widow-orphan;
-	font-size:11.0pt;
-	font-family:"Calibri",sans-serif;
-	mso-ascii-font-family:Calibri;
-	mso-ascii-theme-font:minor-latin;
-	mso-hansi-font-family:Calibri;
-	mso-hansi-theme-font:minor-latin;
-	mso-bidi-font-family:Arial;
-	mso-bidi-theme-font:minor-bidi;
-	mso-ansi-language:NL;}
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	mso-ansi-language:NL;
+	mso-fareast-language:NL;}
 table.MsoTableGrid
 	{mso-style-name:"Table Grid";
 	mso-tstyle-rowband-size:0;
 	mso-tstyle-colband-size:0;
 	mso-style-priority:59;
 	mso-style-unhide:no;
-	border:solid black 1.0pt;
-	mso-border-themecolor:text1;
-	mso-border-alt:solid black .5pt;
-	mso-border-themecolor:text1;
+	border:solid windowtext 1.0pt;
+	mso-border-alt:solid windowtext .5pt;
 	mso-padding-alt:0cm 5.4pt 0cm 5.4pt;
-	mso-border-insideh:.5pt solid black;
-	mso-border-insideh-themecolor:text1;
-	mso-border-insidev:.5pt solid black;
-	mso-border-insidev-themecolor:text1;
+	mso-border-insideh:.5pt solid windowtext;
+	mso-border-insidev:.5pt solid windowtext;
 	mso-para-margin:0cm;
+	line-height:120%;
 	mso-pagination:widow-orphan;
-	font-size:11.0pt;
-	font-family:"Calibri",sans-serif;
-	mso-ascii-font-family:Calibri;
-	mso-ascii-theme-font:minor-latin;
-	mso-hansi-font-family:Calibri;
-	mso-hansi-theme-font:minor-latin;
-	mso-bidi-font-family:Arial;
-	mso-bidi-theme-font:minor-bidi;
-	mso-ansi-language:NL;}
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	mso-ansi-language:NL;
+	mso-fareast-language:NL;}
 </style>
 <![endif]-->
 </head>
@@ -932,79 +732,22 @@ table.MsoTableGrid
 <body lang=EN-US style='tab-interval:36.0pt;word-wrap:break-word'>
 <!--StartFragment-->
 
-<p class=MsoNormal><span lang=EN-GB style='font-size:14.0pt;line-height:107%;
-mso-ansi-language:EN-GB'>Test Plan<o:p></o:p></span></p>
-
-<p class=MsoNormal><span lang=EN-GB style='font-size:14.0pt;line-height:107%;
-mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'>The goal of
-the test plan is to verify that the developed system is performing as expected,
-including reading the sensor data, computing it accordingly to the inverse kinematic
-model and successfully controlling the motor. Besides the intended operation,
-system should have a certain level of fault tolerance, which is achieved by
-applying hardware and software redundancy strategies.&nbsp;In addition, system
-should provide a membership service to easily adapt data transfer and integrity
-between different nodes of the system, allowing to add or remove trailers
-without need to change the algorithm by the user.<o:p></o:p></span></p>
-
-<p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'>The test
-plan will be executed following the previously estimated FMEA results, however,
-due to time constraints and the opportunity to fix certain types of faults by
-simply implementing more hardware redundancy, which can be achieved relatively
-easily, but brings a little necessity to perform it, the issues aimed to be
-fixed were narrowed down to 3 groups:<o:p></o:p></span></p>
-
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt;mso-list:l0 level1 lfo1'><![if !supportLists]><span
-lang=EN-GB style='mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
-mso-ansi-language:EN-GB'><span style='mso-list:Ignore'>1.<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-lang=EN-GB style='mso-ansi-language:EN-GB'>Loss of a Truck. Failures associated
-with a loss of the truck are noted as #1, #7 and #12 in the table <span
-style='color:red'>X</span>.<o:p></o:p></span></p>
-
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt;mso-list:l0 level1 lfo1'><![if !supportLists]><span
-lang=EN-GB style='mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
-mso-ansi-language:EN-GB'><span style='mso-list:Ignore'>2.<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-lang=EN-GB style='mso-ansi-language:EN-GB'>Loss of a Trailer. Failures #2, #5,
-#8 and #12 represent the loss of the Trailer.<o:p></o:p></span></p>
-
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt;mso-list:l0 level1 lfo1'><![if !supportLists]><span
-lang=EN-GB style='mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
-mso-ansi-language:EN-GB'><span style='mso-list:Ignore'>3.<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-lang=EN-GB style='mso-ansi-language:EN-GB'>Uncertainty of the signals. Faults
-related to signals being tampered with are mentioned in faults #6 and #13.<o:p></o:p></span></p>
-
-<p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'>The scope
-of the testing will be limited to the control algorithm of the system, fault tolerance
-of previously mentioned 3 groups of faults, as well as basic membership
-service. Table below represents the steps that has to be checked to either pass
-or fail functionality of the system. The test happens mostly by verifying if
-architecture works as intended, as well as disconnecting/connecting power, CAN
-communication and sensor wires to verify that applied fault tolerance measures are
-working. Test will be performed without changing the algorithm, but using HANTune
-and <span style='color:red'>*Software for CAN readings in RT*.<o:p></o:p></span></span></p>
 
 
-
-N.O. | Step | Pass if | Pass/ Fail
--- | -- | -- | --
-1. | Connect one cart to the tractor and   verify if it can control the motor depending on both desired rotation angle   and articulation angle of the first cart. | Motor is being controlled   correctly per kinematic model by changing two potentiometer values. |  
-2. | Connect one more cart, and verify   if motor is controlled by 3 inputs | Motor is being controlled   correctly per kinematic model by changing three potentiometer values. Both   carts sequence is known to the main controller and End-of-Line resistor   switches accordingly. |  
-3. | Disconnect last cart, and verify   if motor control is back to two inputs. | Motor is being controlled   correctly per kinematic model by changing mentioned potentiometer values. |  
-4. | Disconnect the power source of the   main tractor. Verify if main tractor role switches to the redundant tractor. | Motor control continues as   intended, main tractor role moves to a secondary tractor. |  
-5. | Without recovering the system,   disconnect the motor control PWM signal of the new main tractor, and verify   that a third tractor receives control of the motor by becoming main tractor. | Motor control continues as intended   after some time, allowing to create a deviation fault, thus the control of   the motor and role of the main tractor is reassigned to the third redundant   tractor. |  
-6. | Recover the system and connect second   trailer. Disconnect one of each tractors | Motor is being controlled   correctly per kinematic model by changing three potentiometer values. Both   carts sequence is known to the main controller. |  
-7. | Disconnect a single CAN   communication channel of each Tractor-Cart and Cart-Cart connection. Verify motor   control continues. | Motor is still  controlled correctly per kinematic model by   changing three potentiometer values. Both carts sequence is known to the main   controller. |  
-8. | Recover the system. Disconnect the   potentiometer connection going to the first cart. | Motor is still  controlled correctly per kinematic model by   changing three potentiometer values. |  
-9. | Recover the system. Disconnect the   potentiometer connection going to the second cart. | Motor is still  controlled correctly per kinematic model by   changing three potentiometer values. |  
-10. | Recover the system. Using the HANTune,   manipulate the values sent by the single communication channel. Verify that the   tampered values are dismissed by the tractor. | Tractor places the CAN channel or a   cart into a TimeOut mode, which means for certain period of time the values   sent by that channel/cart are dismissed and data sent by redundant channels   are controlling the motor. |  
-
+N.O. | Step | Pass if
+-- | -- | --
+1. | Connect one   cart to the tractor and verify if it can control the motor depending on both desired   rotation angle and articulation angle of the first cart. | Motor is   being controlled correctly per kinematic model by changing two potentiometer   values.
+2. | Connect   one more cart, and verify if motor is controlled by 3 inputs | Motor is   being controlled correctly per kinematic model by changing three   potentiometer values. Both carts sequence is known to the main controller and   End-of-Line resistor switches accordingly.
+3. | Disconnect   last cart, and verify if motor control is back to two inputs. | Motor is   being controlled correctly per kinematic model by changing mentioned   potentiometer values.
+4. | Disconnect   the power source of the main tractor. Verify if main tractor role switches to   the redundant tractor. | Motor   control continues as intended, main tractor role moves to a secondary   tractor.
+5. | Without   recovering the system, disconnect the motor control PWM signal of the new   main tractor, and verify that a third tractor receives control of the motor   by becoming main tractor. | Motor   control continues as intended after some time, allowing to create a deviation   fault, thus the control of the motor and role of the main tractor is   reassigned to the third redundant tractor.
+6. | Recover   the system and connect second trailer. Disconnect one of each tractors | Motor is   being controlled correctly per kinematic model by changing three   potentiometer values. Both carts sequence is known to the main controller.
+7. | Disconnect   a single CAN communication channel of each Tractor-Cart and Cart-Cart   connection. Verify motor control continues. | Motor is still    controlled correctly per kinematic   model by changing three potentiometer values. Both carts sequence is known to   the main controller.
+8. | Recover   the system. Disconnect the potentiometer connection going to the first cart. | Motor is still    controlled correctly per kinematic   model by changing three potentiometer values.
+9. | Recover   the system. Disconnect the potentiometer connection going to the second cart. | Motor is still    controlled correctly per kinematic   model by changing three potentiometer values.
+10. | Recover   the system. Using the HANTune, manipulate the values sent by the single communication   channel. Verify that the tampered values are dismissed by the tractor. | Tractor   places the CAN channel or a cart into a TimeOut mode, which means for certain   period of time the values sent by that channel/cart are dismissed and data   sent by redundant channels are controlling the motor.
 
 
-<p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <!--EndFragment-->
 </body>
